@@ -1,92 +1,88 @@
-# 3rd Semester SVIT Notes
+# ✎ 3rd Sem SVIT Notes — the sketchbook
 
-A modern, high-performance website for accessing 3rd semester notes for CSE, CSE (AI & ML), CSE (DS), and ISE students at SVIT/VTU.
+**🌐 Live site → [https://hammidbinaejaz.github.io/3RD-SEM-SVIT-NOTES/](https://hammidbinaejaz.github.io/3RD-SEM-SVIT-NOTES/)**
 
-## 🚀 Features
+3rd semester (VTU 2022 scheme) study material for SVIT — exam answers ranked by PYQ repetition, module notes, previous-year papers and question banks. Preview any PDF in the browser or download it.
 
-- **Ultra-Smooth Performance**: 60fps animations using requestAnimationFrame
-- **Modern UI/UX**: Glassmorphism design with gradient accents
-- **Custom Cursor**: Smooth RAF-based cursor with hover effects (desktop only)
-- **Real-time Search**: Debounced search with instant filtering
-- **Filter System**: Filter notes by Core/Elective subjects
-- **Auto-hiding Navbar**: Smart navbar that hides on scroll down
-- **Progress Bar**: Visual scroll progress indicator
-- **Toast Notifications**: Beautiful notifications for download confirmations
-- **3D Card Effects**: Interactive tilt effects on hover
-- **Dark Mode**: Toggle between light and dark themes
-- **Fully Responsive**: Optimized for mobile, tablet, and desktop
-- **Link Validation**: Automatic validation of file links
-- **Smooth Animations**: GPU-accelerated transforms and Intersection Observer
+| Subject | Code | Files |
+|---|---|---|
+| **Mathematics for Computer Science** | BCS301 | 6 |
+| **Digital Design & Computer Organization** | BCS302 | 7 |
+| **Operating Systems** | BCS303 | 13 |
+| **Data Structures & Applications** | BCS304 | 12 |
+| **Object Oriented Programming with Java** | BCS306A | 15 |
+| **Social Connect & Responsibility** | BSCK307 | 1 |
 
-## 📁 Structure
+## 📁 Layout
 
 ```
-3RD-SEM-SVIT-NOTES/
-├── index.html          # Main HTML file
-├── style.css           # Styling with glassmorphism and animations
-├── script.js           # JavaScript with all features
-├── README.md           # This file
-├── DATA-STRUCTURES/    # Data Structures notes
-├── DDCO/              # DDCO notes
-├── JAVA/              # Java notes
-├── MATHS/             # Mathematics notes
-├── OS/                # Operating Systems notes
-└── SCR.pdf            # SCR notes
+<SUBJECT>/Answers/      exam answers (read first)
+<SUBJECT>/Notes/        module notes, slides, handwritten scans
+<SUBJECT>/Extras/       lab manuals & syllabus
+PYQs/<SUBJECT>/         VTU papers, schemes & internals
+Question-Banks/<SUBJECT>/ important-question sets
 ```
 
-## 🎨 Performance Optimizations
+### MATHS — Mathematics for Computer Science (BCS301)
 
-- ✅ requestAnimationFrame for all animations
-- ✅ Debounced search input (250ms)
-- ✅ Passive scroll listeners
-- ✅ Intersection Observer for reveal animations
-- ✅ GPU-accelerated transforms (translate3d, scale)
-- ✅ Reduced reflows and forced layouts
-- ✅ Optimized CSS transitions
-- ✅ Smooth cubic-bezier easing
+**Notes:** [Complete Notes · All Modules](MATHS/Notes/MATHS-Complete-Notes.pdf) · [Maths Handbook](MATHS/Notes/MATHS-VTU-Handbook.pdf)
 
-## 🔗 Link Format
+**PYQs:** [Dec 2023 / Jan 2024](PYQs/MATHS/MATHS-BCS301-Dec2023-Jan2024.pdf) · [Model Paper · Set 1](PYQs/MATHS/MATHS-BCS301-Model-Paper-Set1.pdf) · [Model Paper · Set 1 · Solutions](PYQs/MATHS/MATHS-BCS301-Model-Paper-Set1-Solutions.pdf) · [Model Paper · Set 2 · Solutions](PYQs/MATHS/MATHS-BCS301-Model-Paper-Set2-Solutions.pdf)
 
-All download links use the GitHub raw file format:
-```
-https://raw.githubusercontent.com/hammidbinaejaz/3RD-SEM-SVIT-NOTES/main/[path]
-```
+### DDCO — Digital Design & Computer Organization (BCS302)
 
-## 📱 Browser Support
+**★ Exam Answers:** [IA-2 Answers · M3 & M4](DDCO/Answers/DDCO-IA2-Answers.pdf)
 
-- Chrome/Edge (latest)
-- Firefox (latest)
-- Safari (latest)
-- Mobile browsers (iOS Safari, Chrome Mobile)
+**Notes:** [Complete Notes · All Modules](DDCO/Notes/DDCO-Complete-Notes.pdf)
 
-## 🛠️ Setup
+**Question Banks:** [Module-wise Question Bank](Question-Banks/DDCO/DDCO-Modulewise-QB.pdf) · [Important Questions (SIMP)](Question-Banks/DDCO/DDCO-SIMP-Questions.pdf)
 
-1. Clone or download this repository
-2. Ensure all PDF files are in their respective folders
-3. Push to GitHub Pages or deploy to any static hosting
-4. The site will automatically validate links and show warnings for missing files
+**PYQs:** [Dec 2023 / Jan 2024](PYQs/DDCO/DDCO-BCS302-Dec2023-Jan2024.pdf) · [Dec 2023 / Jan 2024 · Solutions](PYQs/DDCO/DDCO-BCS302-Dec2023-Jan2024-Solutions.pdf) · [Model Paper · Set 1](PYQs/DDCO/DDCO-BCS302-Model-Paper-Set1.pdf)
 
-## 📝 Notes
+### OS — Operating Systems (BCS303)
 
-- Custom cursor is automatically disabled on mobile devices
-- File validation runs in the background and logs results to console
-- Missing files report is saved to localStorage
-- Dark mode preference is saved to localStorage
+**★ Exam Answers:** [Module 1 · Exam Answers](OS/Answers/OS-Module-1-Answers.pdf) · [Module 2 · Exam Answers](OS/Answers/OS-Module-2-Answers.pdf) · [Module 3 · Exam Answers](OS/Answers/OS-Module-3-Answers.pdf) · [Module 4 · Exam Answers](OS/Answers/OS-Module-4-Answers.pdf) · [Exam Answers · All Modules](OS/Answers/OS-All-Modules-Answers.pdf)
 
-## 🎯 Subjects Included
+**Notes:** [Module 3 · Notes](OS/Notes/OS-Module-3-Notes.pdf) · [Module 4 · Notes](OS/Notes/OS-Module-4-Notes.pdf) · [Module 5 · Notes](OS/Notes/OS-Module-5-Notes.pdf)
 
-- **Mathematics [BCS301]**
-- **Data Structures [BCS304]**
-- **JAVA [BCS306A]**
-- **Operating Systems [BCS302]**
-- **DDCO [BCS302]**
-- **SCR**
+**Question Banks:** [Question Bank](Question-Banks/OS/OS-Question-Bank.pdf)
 
-## 📧 Contact
+**PYQs:** [Dec 2023 / Jan 2024](PYQs/OS/OS-BCS303-Dec2023-Jan2024.pdf) · [Model Paper · Set 1](PYQs/OS/OS-BCS303-Model-Paper-Set1.pdf)
 
-For issues or suggestions, contact: hamidbinaejaz@gmail.com
+**Lab & Syllabus:** [Lab Programs (1–5)](OS/Extras/OS-Lab-Programs.pdf) · [Lab Question List](OS/Extras/OS-Lab-Question-List.pdf)
+
+### DSA — Data Structures & Applications (BCS304)
+
+**Notes:** [Module 2 · Queues](DSA/Notes/DSA-Module-2-Queues.pdf) · [Module 4 · Graphs](DSA/Notes/DSA-Module-4-Graphs.pdf) · [Module 5 · Priority Queues](DSA/Notes/DSA-Module-5-Priority-Queues.pdf)
+
+**Question Banks:** [Module-wise Question Bank](Question-Banks/DSA/DSA-Modulewise-QB.pdf) · [Question Bank · Modules 3–5](Question-Banks/DSA/DSA-Modules-3-5-QB.pdf) · [Important Questions (SIMP)](Question-Banks/DSA/DSA-SIMP-Questions.pdf)
+
+**PYQs:** [June / July 2024 · Solutions](PYQs/DSA/DSA-BCS304-Jun-Jul2024-Solutions.pdf) · [Dec 2023 / Jan 2024](PYQs/DSA/DSA-BCS304-Dec2023-Jan2024.pdf) · [Dec 2023 / Jan 2024 · Solutions](PYQs/DSA/DSA-BCS304-Dec2023-Jan2024-Solutions.pdf) · [Model Paper · Set 1](PYQs/DSA/DSA-BCS304-Model-Paper-Set1.pdf) · [Model Paper · Set 1 · Solutions](PYQs/DSA/DSA-BCS304-Model-Paper-Set1-Solutions.pdf)
+
+**Lab & Syllabus:** [Lab Programs (1–12)](DSA/Extras/DSA-Lab-Programs.pdf)
+
+### JAVA — Object Oriented Programming with Java (BCS306A)
+
+**★ Exam Answers:** [Module 1 · Exam Answers](JAVA/Answers/JAVA-Module-1-Answers.pdf) · [Module 2 · Exam Answers](JAVA/Answers/JAVA-Module-2-Answers.pdf) · [Modules 3 & 4 · Exam Answers](JAVA/Answers/JAVA-Module-3-4-Answers.pdf) · [Module 5 · Exam Answers](JAVA/Answers/JAVA-Module-5-Answers.pdf)
+
+**Question Banks:** [Important Questions](Question-Banks/JAVA/JAVA-Important-Questions.pdf) · [Module 1 · Question Bank](Question-Banks/JAVA/JAVA-Module-1-QB.pdf) · [Module 2 · Question Bank](Question-Banks/JAVA/JAVA-Module-2-QB.pdf) · [Module 3 · Question Bank](Question-Banks/JAVA/JAVA-Module-3-QB.pdf) · [Module 4 · Question Bank](Question-Banks/JAVA/JAVA-Module-4-QB.pdf)
+
+**PYQs:** [Dec 2023 / Jan 2024](PYQs/JAVA/JAVA-BCS306A-Dec2023-Jan2024.pdf) · [Dec 2023 / Jan 2024 · Solutions](PYQs/JAVA/JAVA-BCS306A-Dec2023-Jan2024-Solutions.pdf) · [Model Paper](PYQs/JAVA/JAVA-BCS306A-Model-Paper.pdf) · [Model Paper · Solutions](PYQs/JAVA/JAVA-BCS306A-Model-Paper-Solutions.pdf) · [Dec 2017 / Jan 2018](PYQs/JAVA/JAVA-15CS45-Dec2017-Jan2018.pdf)
+
+**Lab & Syllabus:** [Lab Programs (1–8)](JAVA/Extras/JAVA-Lab-Programs.pdf)
+
+### SCR — Social Connect & Responsibility (BSCK307)
+
+**Lab & Syllabus:** [Activity Report · Sample](SCR/Extras/SCR-Activity-Report.pdf)
+
+## 📚 Other semesters
+
+- [3rd Sem](https://hammidbinaejaz.github.io/3RD-SEM-SVIT-NOTES/) ← you are here
+- [4th Sem](https://hammidbinaejaz.github.io/4TH-SEM-SVIT-NOTES/)
+- [5th Sem](https://hammidbinaejaz.github.io/5TH-SEM-SVIT-NOTES/)
+- [6th Sem](https://hammidbinaejaz.github.io/6TH-SEM-SVIT-NOTES/)
+- [7th Sem](https://hammidbinaejaz.github.io/7TH-SEM-SVIT-NOTES/)
 
 ---
 
-**Made with ❤️ for SVIT students**
-
+Made with ☕ & ✎ — if this helped, drop a ⭐.
