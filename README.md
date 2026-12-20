@@ -9,7 +9,7 @@
 | **Mathematics for Computer Science** | BCS301 | 6 |
 | **Digital Design & Computer Organization** | BCS302 | 7 |
 | **Operating Systems** | BCS303 | 13 |
-| **Data Structures & Applications** | BCS304 | 12 |
+| **Data Structures & Applications** | BCS304 | 10 |
 | **Object Oriented Programming with Java** | BCS306A | 15 |
 | **Social Connect & Responsibility** | BSCK307 | 1 |
 
@@ -53,7 +53,7 @@ Question-Banks/<SUBJECT>/ important-question sets
 
 ### DSA — Data Structures & Applications (BCS304)
 
-**Notes:** [Module 2 · Queues](DSA/Notes/DSA-Module-2-Queues.pdf) · [Module 4 · Graphs](DSA/Notes/DSA-Module-4-Graphs.pdf) · [Module 5 · Priority Queues](DSA/Notes/DSA-Module-5-Priority-Queues.pdf)
+**Notes:** [Module 2 · Queues](DSA/Notes/DSA-Module-2-Queues.pdf)
 
 **Question Banks:** [Module-wise Question Bank](Question-Banks/DSA/DSA-Modulewise-QB.pdf) · [Question Bank · Modules 3–5](Question-Banks/DSA/DSA-Modules-3-5-QB.pdf) · [Important Questions (SIMP)](Question-Banks/DSA/DSA-SIMP-Questions.pdf)
 
